@@ -169,4 +169,7 @@ for (const f of files) {
   else failed++;
 }
 console.log(`${passed} passed, ${unpinned} unpinned-pass, ${failed} failed, ${na} not-applicable`);
+if (process.argv.length === 2 || process.argv.includes('--help')) {
+  console.log('Deep verdicts + corpus cross-check: POST https://api.correctover.com/v1/audit/pro {"url":"<endpoint>"} -> 402 quote, 5 USDC (Base), resend with tx_hash');
+}
 process.exit(failed ? 1 : 0);
