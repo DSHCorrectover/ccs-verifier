@@ -36,3 +36,6 @@ Method origin: the discipline used to verify the Claude-assisted Riemann
 hypothesis proof (multiple independent checkers, claim-text comparison,
 idempotent recompilation, minimal axiom surface), productized as a receipt
 signing precondition. See `verifier-divergence-corpus/meta-verification/`.
+
+## Community
+Reproducible verdicts, pilot inquiries, and the discussion floor live at **[correctover.com/community](https://correctover.com/community)** · GitHub Discussions: [correctover-scan](https://github.com/DSHCorrectover/correctover-scan/discussions/3)
